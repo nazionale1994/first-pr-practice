@@ -1,0 +1,10 @@
+{
+  "name": "first-pr-practice",
+  "version": "1.0.0",
+  "description": "A tiny math utility library, used as a sandbox for practicing the GitHub PR workflow.",
+  "main": "src/math.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
